@@ -1,0 +1,26 @@
+﻿person id ,STAFF NAME,staff pc/entity ,Staff Appointment,TOTAL DAYS,total cost (s$),Total Credits(s),milestone status ,Course Competency,proficiency level ,Country,course title ,ORGANISER,FY ,Start Date,end date ,CREDITS,duration ,Cost,STATUS 
+1001,Alice Lim,AI Engineering,Engineer,5,0,10,IN-PROGRESS,Engineering,Foundation,Singapore,Applied Python Engineering,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0, completed 
+1002,ALICE LIM ,AI Engineering,Engineer,5,0,10,IN-PROGRESS,Engineering,Foundation,Singapore,Data Engineering Essentials,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,Attended
+1003,Brenda Chan,AI Engineering,Senior Engineer,5,0,10,IN-PROGRESS,Engineering,Foundation,Singapore,DSTA Software Development Processes Course,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1004,Brenda Chan ,AI Engineering,Senior Engineer,5,0,10,IN-PROGRESS,Engineering,Foundation,Singapore,coding workshop by c3d,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0, completed 
+1005,Brenda Chan,AI Engineering,Senior Engineer,5,0,10,IN-PROGRESS,Engineering,Foundation,Singapore,Defence Technology Policy & Planning Course,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,Passed
+1006,Brenda Chan ,AI Engineering,Senior Engineer,5,0,10,IN-PROGRESS,Engineering,Foundation,Singapore,Cloud Architecture Essentials,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,ATTENDED
+1007,Chen Wei,DI&UX,Project Manager,5,0,10,IN-PROGRESS,Design,Foundation,Singapore,DSTA Software Development Processes Course,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,CoMpLeTe
+1008,Chen Wei ,DI&UX,Project Manager,5,0,10,IN-PROGRESS,Design,Foundation,Singapore,Digital User Experience Design,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,CoMpLeTe
+1009,Chen Wei,DI&UX,Project Manager,5,0,10,IN-PROGRESS,Design,Foundation,Singapore,Defence Technology Policy & Planning Course,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,CoMpLeTe
+1010,Chen Wei ,DI&UX,Project Manager,5,0,10,IN-PROGRESS,Design,Foundation,Singapore,Service Design Studio,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,CoMpLeTe
+1011,Chen Wei,DI&UX,Project Manager,5,0,10,IN-PROGRESS,Design,Foundation,Singapore,User Research Masterclass,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,CoMpLeTe
+1012,Chen Wei ,DI&UX,Project Manager,5,0,5,IN-PROGRESS,Design,Foundation,Singapore,Accessibility for Digital Services,DSTA Academy,FY25,2025-01-06,2025-01-10,5,5,0,CoMpLeTe
+1013,Devika Nair,CAPE - Platform Enablement,Engineer,5,0,10,IN-PROGRESS,Cloud,Foundation,Singapore,Digitalisation Track,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1014,Devika Nair ,CAPE - Platform Enablement,Engineer,5,0,10,IN-PROGRESS,Cloud,Foundation,Singapore,Defence Technology Policy & Planning Course,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1015,Devika Nair,CAPE - Platform Enablement,Engineer,5,0,10,IN-PROGRESS,Cloud,Foundation,Singapore,Cloud Operations,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1016,Devika Nair ,CAPE - Platform Enablement,Engineer,5,0,10,IN-PROGRESS,Cloud,Foundation,Singapore,Platform Reliability Engineering,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1017,Ethan Goh,AI Engineering,Programme Manager,5,0,10,SEM-P achieved ,Engineering,Foundation,Singapore,DSTA Software Development Processes Course,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1018,Ethan Goh ,AI Engineering,Programme Manager,5,0,10,SEM-P achieved ,Engineering,Foundation,Singapore,Coding Workshop,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1019,Ethan Goh,AI Engineering,Programme Manager,5,0,10,SEM-P achieved ,Engineering,Foundation,Singapore,Defence Technology Policy & Planning Course,DSTA Academy,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1020,Ethan Goh ,AI Engineering,Programme Manager,10,0,0,SEM-P achieved ,Engineering,Foundation,Singapore,Systems Engineering and Management Common Course,DSTA Academy,FY25,2025-01-06,2025-01-15,0,10,0,COMPLETED
+1021,Ethan Goh,AI Engineering,Programme Manager,5,0,10,SEM-P achieved ,Engineering,Foundation,Singapore,Advanced AI Systems,External Provider,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1022,Ethan Goh ,AI Engineering,Programme Manager,5,0,10,SEM-P achieved ,Engineering,Foundation,Singapore,AI Safety Engineering,External Provider,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1023,Ethan Goh,AI Engineering,Programme Manager,5,0,10,SEM-P achieved ,Engineering,Foundation,Singapore,MLOps Architecture,External Provider,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1024,Farah Noor ,C3-AI,Senior Engineer,5,0,10, sem-t achieved ,Engineering,Foundation,Singapore,Operational AI Fundamentals,External Provider,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED
+1025,Grace Lee,Software Engineering,Corporate Staff,5,0,10,IN-PROGRESS,Engineering,Foundation,Singapore,Software Quality Essentials,External Provider,FY25,2025-01-06,2025-01-10,10,5,0,COMPLETED

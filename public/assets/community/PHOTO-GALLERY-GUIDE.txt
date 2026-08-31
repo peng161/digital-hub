@@ -1,0 +1,26 @@
+HOW TO ADD PHOTOS
+=================
+
+1. Prepare a JPG image for web use. A longest edge of about 1600 pixels is
+   normally sufficient.
+2. Give it a short filename using lowercase letters, numbers and hyphens only,
+   for example: welfare-day-2026.jpg
+3. Upload the image into this same assets/community folder.
+4. Open gallery-data.js in a plain-text editor.
+5. Add a new object before the final closing ] and separate it from the previous
+   object with a comma:
+
+  {
+    file: "welfare-day-2026.jpg",
+    category: "Welfare activity",
+    title: "A day out together",
+    meta: "August 2026",
+    alt: "Colleagues taking part in a team welfare activity"
+  }
+
+6. Save gallery-data.js and refresh the webpage.
+
+Set featured: true on only one photo to make it the large lead image.
+The alt description should briefly explain what the image shows for colleagues
+who use assistive technology. Confirm internal photo-consent requirements before
+publishing identifiable people.

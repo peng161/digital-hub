@@ -1,0 +1,26 @@
+HOW TO UPDATE THE PAA LIST
+==========================
+
+1. Open paa-directory.xlsx in Excel.
+2. Use the PAA Directory sheet.
+3. Enter one row for each Group, Cluster, Value Band and System combination.
+4. Choose Group, Value Band and System from the dropdown lists.
+5. Enter the Primary PAA and Backup PAA exactly as staff should see them.
+6. Keep these six headings unchanged:
+
+   Group | Cluster | Value Band | System | Primary PAA | Backup PAA
+
+   Use CAPE, AI or DE in the Group column. For example, C3-AI belongs to AI.
+
+7. Save the file with the name paa-directory.xlsx.
+8. Replace the existing workbook in the website's data folder.
+9. Refresh the SharePoint page.
+
+LOCAL TESTING
+
+A browser opened directly from a local folder cannot automatically read the
+workbook. In the PAA lookup, select "Test updated Excel" and choose the saved
+workbook. The updated list will appear immediately on that device.
+
+The paa-directory.js file is a fallback used only when the Excel workbook is
+unavailable. Routine PAA updates should be made in Excel instead.

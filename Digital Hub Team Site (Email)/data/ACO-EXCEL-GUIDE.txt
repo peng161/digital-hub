@@ -1,0 +1,23 @@
+DIGITAL HUB - ACCEPTANCE OFFICER (AcO) LIST
+
+Edit this workbook when the authorised Acceptance Officers change:
+
+  acceptance-officers.xlsx
+
+Use one row for each officer. Keep these four headings unchanged:
+
+  Name | Role | Status | Notes
+
+Only rows with Status set to Active will appear on the webpage.
+Set a former officer to Inactive instead of deleting the row if you want to
+retain the history.
+
+On SharePoint, replace the workbook in the data folder and refresh the page.
+For local file testing, open the Procurement receipt step and choose
+"Test updated Excel".
+
+IMPORTANT PROCESS CONTROL
+
+Only an authorised Acceptance Officer (AcO) may perform the goods/service
+receipt in the system. The AcO shall complete it within 14 calendar days of
+receiving the goods or services.

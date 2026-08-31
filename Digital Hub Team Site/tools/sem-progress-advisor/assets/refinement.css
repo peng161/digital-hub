@@ -1,0 +1,90 @@
+/* Shared Digital Hub refinement: readable, restrained and consistent */
+:root {
+  --shadow: 0 1px 2px rgba(0,0,0,.045);
+}
+
+body { font-size: 16px; line-height: 1.58; }
+.shell { width: min(1200px,calc(100% - 48px)); }
+.topbar { height: 68px; }
+.mark { width: 40px; height: 40px; }
+.brand small { font-size: .8rem; }
+.ghost, .theme-toggle { min-height: 44px; padding: 9px 13px; }
+.ghost { border-radius: 10px; }
+
+.hero { padding: 72px 0 92px; }
+.hero h1 { max-width: 760px; font-size: clamp(3rem,5.4vw,5.1rem); letter-spacing: -.055em; }
+.hero p { font-size: 1rem; line-height: 1.55; }
+.crumb { font-size: .8rem; }
+.eyebrow { font-size: .75rem; letter-spacing: .075em; }
+.privacy { border-radius: 14px; }
+.privacy strong, .privacy small { font-size: .8rem; }
+
+.workspace { margin-top: -42px; }
+.panel { padding: 28px; border-radius: 18px; box-shadow: var(--shadow); }
+.step-title { margin-bottom: 22px; }
+.step-title b { width: 36px; height: 36px; flex-basis: 36px; border-radius: 11px; }
+.step-title h2 { font-size: 1.4rem; }
+.step-title p, .track-guidance > p, .section-head p, .drop p,
+.profile-card p, .engineer-hint small, .portal-note { font-size: .875rem; line-height: 1.55; }
+
+.export-step { min-height: 82px; padding: 14px; border-radius: 14px; }
+.export-step strong { font-size: .94rem; }
+.export-step small { font-size: .8rem; }
+.drop { min-height: 220px; border-width: 1px; border-radius: 16px; }
+.drop h3 { font-size: 1.05rem; }
+.drop button, .primary, .ghost, .track-buttons button,
+.timeline-type button, .filebar button { min-height: 44px; border-radius: 10px; font-size: .875rem; }
+
+.baseline, .track-picker, .timeline-card, .metric, .track-guidance,
+.track-column, .target-date, .profile-card { border-radius: 14px; }
+.baseline label > span, .baseline-choice > span { font-size: .82rem; }
+.baseline input { min-height: 44px; font-size: .9rem; }
+.timeline-type button { padding: 10px 12px; }
+.timeline-type button small { font-size: .78rem; }
+.track-picker > small { font-size: .84rem; }
+.track-buttons button { padding: 10px 14px; }
+.timeline-status span { font-size: .84rem; }
+.timeline-marker small { font-size: .75rem; }
+.target-date small, .target-date span { font-size: .8rem; }
+.metric small { font-size: .8rem; }
+.track-column h3 { font-size: 1rem; }
+.track-column > p, .course-check, .elective-item,
+.no-items, .review-note { font-size: .84rem; line-height: 1.5; }
+.elective-item em { font-size: .72rem; }
+.section-head h2 { font-size: 1.4rem; }
+
+table { font-size: .875rem; }
+th { font-size: .75rem; letter-spacing: .045em; }
+th, td { padding: 13px 14px; }
+.status { font-size: .75rem; }
+footer { font-size: .84rem; }
+
+/* Let spacing and hierarchy do the grouping instead of heavy decoration. */
+.track-guidance, .track-column, .timeline-card, .profile-card { box-shadow: none; }
+.portal-step:hover { transform: translateY(-1px); }
+
+@media (max-width: 700px) {
+  .shell { width: calc(100% - 28px); }
+  .hero { padding: 48px 0 72px; }
+  .hero h1 { font-size: clamp(2.7rem,13vw,3.8rem); }
+  .workspace { margin-top: -28px; }
+  .panel { padding: 20px; }
+  .export-step { min-height: 72px; }
+}
+
+/* Legibility guardrails for high-resolution office displays. */
+.brand small, .theme-toggle-label, .crumb, .eyebrow,
+.privacy strong, .privacy small { font-size: 13px; }
+.step-title p, .track-guidance > p, .section-head p, .drop p,
+.profile-card p, .engineer-hint small, .portal-note,
+.export-step small, .baseline label > span, .baseline-choice > span,
+.timeline-type button small, .track-picker > small,
+.timeline-status span, .timeline-marker small,
+.target-date small, .target-date span, .metric small,
+.track-column > p, .course-check, .elective-item,
+.no-items, .review-note, footer { font-size: 14px; }
+.export-step strong, .drop button, .primary, .ghost,
+.track-buttons button, .timeline-type button, .filebar button,
+.baseline input { font-size: 15px; }
+table { font-size: 14px; }
+th, .status, .elective-item em { font-size: 13px; }
